@@ -16,8 +16,8 @@ Repos will appear here as episodes are released.
 
 ## Your hosts
 
-- **Ezequiel Lanza**: AI open source evangelist at Intel
-- **Chandan Kumar**: founder of [BeCloudReady](https://becloudready.com) and organizer of [TorontoAI](https://toronto-ai.org)
+- [**Ezequiel Lanza**](https://www.linkedin.com/in/ezelanza/): AI open source evangelist at Intel
+- [**Chandan Kumar**](https://www.linkedin.com/in/kchandank/): founder of [BeCloudReady](https://becloudready.com) and organizer of [TorontoAI](https://toronto-ai.org)
 
 ## Join in
 
